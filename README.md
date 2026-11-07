@@ -22,15 +22,17 @@
 
 # 运行要求 
 
-- 架构为64位  
+- 无原生库依赖支持全部CPU架构:armeabi-v7a arm64-v8a/x86/x86_64 32位与64位设备均可安装  
 
 - Android版本&ge;8  
+
+- 存储空间约10MB  
 
 # 构建 
 
 - Gradle要求9.8.2      
 
-- AGP(AndroidGradlePlugin)要求9.6.0-alpha01   
+- AGP(AndroidGradlePlugin)要求9.6.0-alpha02    
 
 # 构建命令 
 - Windows:  
@@ -56,7 +58,7 @@ gradle assembleDebug
 
 - Android17 通过
 
-> [!CAUTION]
+> [!NOTE]
 > 此测试报告仅供参考请以实际运行状态为准
 
 # 其他分支 
